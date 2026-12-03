@@ -540,7 +540,9 @@ h2{font-size:28px;margin:10px 0 12px;}
 .publicationTitle a{color:var(--brand);text-decoration:underline;text-underline-offset:2px;}
 .publicationAuthors{color:var(--text);font-size:0.98rem;line-height:1.6;margin-top:4px;}
 .publicationVenue{color:var(--muted);font-size:0.95rem;font-weight:600;margin-top:2px;}
-.authorHighlight{font-weight:700;color:var(--text);text-decoration:underline;text-underline-offset:2px;}
+.authorHighlight{font-weight:700;color:var(--text);}
+.authorHighlightPi{text-decoration:underline;text-underline-offset:2px;}
+.publicationLegend{margin:4px 0 12px;color:#475569;font-size:1.1rem;line-height:1.5;}
 .authorAsterisk{text-decoration:none;}
 .authorMarker{text-decoration:none;margin-left:1px;}
 .newsSection{padding-top:0;}

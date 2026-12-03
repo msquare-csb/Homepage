@@ -129,6 +129,7 @@
     {
       "year": 2026,
       "title": "AI-Driven Quantitative Review of Mobility-Stability Trade-Off in Oxide Semiconductors",
+      "highlighted_authors": ["Jun Hyuk Kang"],
       "authors": "Ji Hoon Hong, Chi-Hoon Lee, Hyeon Woo Kim, Dong Won Jeon, Jun Hyuk Kang, Yoon-Seo Kim, Ji-Su Bae, Seonggil Heo, Sangyeon Lee, Jooyeong Na, Jaegook You, Soyeon Hong, Hyunsouk Cho, Jin-Seong Park, Sung Beom Cho",
       "venue": "Nano Convergence 13, Article 4 (2026)",
       "date": "2026-01-31",
@@ -146,6 +147,7 @@
     {
       "year": 2026,
       "title": "Multiscale Insights Enable Rational Design of Solvent-Free Dry Electrode Processing for Advanced Battery Electrode Fabrication",
+      "highlighted_authors": ["Jun Hyuk Kang"],
       "authors": "Jun Hyuk Kang, Woojin Jeong, Min Sung Kang, Hyeon Woo Kim, Dong Won Jeon, Han Uk Lee, Ji Hoon Hong, Seungmin Han, Minseok Kim, Subi Yang, Dongsoo Lee, Patrick Joohyun Kim, Taeseup Song, Moonsu Yoon, Laisuo Su, Junghyun Choi, Sung Beom Cho",
       "venue": "Communications Materials 7, Article 34 (2026)",
       "date": "2026-01-29",
@@ -206,6 +208,7 @@
     {
       "year": 2025,
       "title": "Holey Wrinkled-Multilayered Graphene Scaffolds for Uniform Li-Ion Flux Enabling High-Performance Lithium Metal Anodes",
+      "highlighted_authors": ["Jun Hyuk Kang"],
       "authors": "Sangyeop Kim, Incheol Heo, Jun Hyuk Kang, Min Seok Kang, Junsung Lee, Hee Soo Kim, Dong-Ha Lim, Sung Beom Cho, Won Cheol Yoo",
       "venue": "Journal of Energy Chemistry",
       "date": "2025-09-24",
@@ -233,6 +236,7 @@
     {
       "year": 2025,
       "title": "Rational Material Design of Chemically Inert Oxide Anode Coating Layers for Lithium Metal and All-Solid-State Batteries",
+      "highlighted_authors": ["Jun Hyuk Kang","Woongchan Kim"],
       "authors": "Dong Won Jeon, Wootaek Choi, Jun Hyuk Kang, Hyeon Woo Kim, Min Sung Kang, Woongchan Kim, Han Uk Lee, Hyunseok Ko, Patrick Joohyun Kim, Sung Beom Cho",
       "venue": "Applied Surface Science Advances 29, 100842",
       "date": "2025-08-31",
@@ -302,6 +306,7 @@
     {
       "year": 2025,
       "title": "Design of Optimized Halide Vapor Phase Epitaxy (HVPE) Conditions for Uniform α-Ga2O3 Growth Based on CFD Analysis",
+      "highlighted_authors": ["Woongchan Kim"],
       "authors": "Woongchan Kim, Hyeon Woo Kim, Sung Beom Cho",
       "venue": "Journal of the Korean Ceramic Society, 1-10",
       "date": "2025-06-30",
@@ -403,6 +408,7 @@
     {
       "year": 2025,
       "title": "Anode SHIELD: A Surface Hybrid Interlayer for High-Capacity Anodes Toward Safe and Stable Lithium-Ion Batteries",
+      "highlighted_authors": ["Junhyuk Kang"],
       "authors": "Seungho Lee, Dongsoo Lee, Junhyuk Kang, Subi Yang, Min Sung Kang, Wooseop Jo, Jihoon Seo, Sung Beom Cho, Patrick Joohyun Kim, Junghyun Choi",
       "venue": "Advanced Functional Materials 35 (48), e13744",
       "date": null,
@@ -530,6 +536,7 @@
     {
       "year": 2024,
       "title": "Gasochromic WO3/MoO3 Sensors Prepared by Co-Sputtering for Hydrogen Leak Detection with Long-Lasting Visible Signal",
+      "highlighted_authors": ["Woongchan Kim"],
       "authors": "Chiwan Park, Seung-Ik Han, Le Thai Duy, Rubaya Yeasmin, Gwanggyo Jung, Dong Won Jeon, Woongchan Kim, Sung Beom Cho, Hyungtak Seo",
       "venue": "Sensors and Actuators B: Chemical 426, 137030",
       "date": "2024-11-27",
@@ -645,6 +652,7 @@
     {
       "year": 2024,
       "title": "Predicting the Synthesizability of Double Perovskite Halides via Interface Reaction Pathfinding",
+      "highlighted_authors": ["Woongchan Kim"],
       "authors": "Woongchan Kim, Hyeon Woo Kim, Han Uk Lee, Min Sung Kang, Dong Won Jeon, Soo Won Heo, Sung Beom Cho",
       "venue": "Chemistry of Materials 36 (12), 5904-5911",
       "date": "2024-06-05",
@@ -685,6 +693,7 @@
     {
       "year": 2024,
       "title": "Uniform Synthesis of Bilayer Hydrogen Substituted Graphdiyne for Flexible Piezoresistive Applications",
+      "highlighted_authors": ["Woongchan Kim"],
       "authors": "Mukkath Joseph Josline, Soheil Ghods, Saikiran Kosame, Jun-Hui Choi, Woongchan Kim, Sein Kim, SooHyun Chang, Sang Hwa Hyun, Seung-Il Kim, Ji-Yun Moon, Hyeong Gi Park, Sung Beom Cho, Heongkyu Ju, Jae-Hyun Lee",
       "venue": "Small 20 (25), 2307276",
       "date": null,
@@ -756,6 +765,7 @@
     {
       "year": 2023,
       "title": "High-Throughput Screening on Halide Perovskite Derivatives and Rational Design of Cs3LuCl6",
+      "highlighted_authors": ["Woongchan Kim"],
       "authors": "Hyeon Woo Kim, Joo Hyeong Han, Hyunseok Ko, Tuhin Samanta, Dong Geon Lee, Dong Won Jeon, Woongchan Kim, Yong-Chae Chung, Won Bin Im, Sung Beom Cho",
       "venue": "ACS Energy Letters 8 (8), 3621-3630",
       "date": "2023-08-02",

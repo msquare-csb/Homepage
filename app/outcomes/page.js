@@ -3,6 +3,7 @@
 import { useState } from "react";
 import pubs from "../../data/publications.json";
 import outcomes from "../../data/outcomes.json";
+import members from "../../data/members.json";
 import Card from "../../components/Card";
 
 function normalizeName(name) {
@@ -24,19 +25,22 @@ function normalizeAuthorList(value) {
   return [];
 }
 
-function renderAuthors(authors, keyPrefix, firstAuthors = [], correspondingAuthors = []) {
+const piNames = new Set(["sungbeomcho", "sbeomcho", "sbcho"]);
+const highlightNames = new Set([
+  ...piNames,
+  "hyeonwookim",
+  ...members.filter((member) => member.category !== "Staff" && member.category !== "Alumni").map((member) => normalizeName(member.name).replaceAll(" ", ""))
+]);
+
+function renderAuthors(authors, keyPrefix, firstAuthors = [], correspondingAuthors = [], highlightedAuthors = []) {
   if (!authors) {
     return null;
   }
-  const highlightNames = new Set([
-    "sung beom cho",
-    "s beom cho",
-    "sb cho"
-  ]);
   const firstList = normalizeAuthorList(firstAuthors);
   const corrList = normalizeAuthorList(correspondingAuthors);
   const firstSet = new Set(firstList.map(normalizeName));
   const corrSet = new Set(corrList.map(normalizeName));
+  const highlightedSet = new Set(highlightedAuthors.map((name) => normalizeName(name).replaceAll(" ", "")));
   const names = authors.split(",").map((name) => name.trim()).filter(Boolean);
 
   return names.map((name, index) => {
@@ -44,13 +48,14 @@ function renderAuthors(authors, keyPrefix, firstAuthors = [], correspondingAutho
     const isFirst = firstSet.has(norm);
     const isCorr = corrSet.has(norm);
     const markers = `${isFirst ? "\u2020" : ""}${isCorr ? "*" : ""}`;
-    const isHighlight = highlightNames.has(norm);
+    const compactName = norm.replaceAll(" ", "");
+    const isHighlight = highlightNames.has(compactName) || highlightedSet.has(compactName);
 
     return (
       <span key={`${keyPrefix}-${index}`}>
         {index > 0 ? ", " : ""}
         {isHighlight ? (
-          <strong className="authorHighlight">{name}</strong>
+          <strong className={`authorHighlight${piNames.has(compactName) ? " authorHighlightPi" : ""}`}>{name}</strong>
         ) : (
           <span>{name}</span>
         )}
@@ -174,6 +179,7 @@ export default function OutcomesPage() {
             </span>
           </a>
         </div>
+        <p className="publicationLegend"><strong>Bold</strong>: lab members; †: (co-)first authors; *: (co-)corresponding authors.</p>
         <div className="publicationFilter">
           {filterOptions.map((option) => (
             <button
@@ -215,7 +221,7 @@ export default function OutcomesPage() {
                       }
                     >
                       <div className="publicationAuthors">
-                        {renderAuthors(p.authors, `${p.year}-${p.globalIndex}`, p.first_authors, p.corresponding_authors)}
+                        {renderAuthors(p.authors, `${p.year}-${p.globalIndex}`, p.first_authors, p.corresponding_authors, p.highlighted_authors)}
                       </div>
                       <div className="publicationVenue">{p.venue}</div>
                     </Card>
