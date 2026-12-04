@@ -31,6 +31,9 @@ export default function NewsPage() {
                     </span>
                     <span className="newsSimpleText">
                       {item.text}
+                      {item.paperUrl ? (
+                        <> <a className="newsSourceLink" href={item.paperUrl} target="_blank" rel="noreferrer">Link <span aria-hidden="true">↗</span></a> Congratulations!</>
+                      ) : null}
                       {item.sourceUrl ? (
                         <>
                           {" "}
@@ -71,7 +74,12 @@ export default function NewsPage() {
                   <span className="newsSimpleDate">{formatMonthDayYear(item.date)}</span>
                   <span className="newsSimpleTitle">{item.title}</span>
                 </p>
-                <p className="newsSimpleText">{item.text}</p>
+                <p className="newsSimpleText">
+                  {item.text}
+                  {item.paperUrl ? (
+                    <> <a className="newsSourceLink" href={item.paperUrl} target="_blank" rel="noreferrer">Link <span aria-hidden="true">↗</span></a> Congratulations!</>
+                  ) : null}
+                </p>
               </article>
             )
           )}

@@ -106,12 +106,12 @@ test("Advanced Materials Back Cover news includes the cover artwork and DOI", ()
     )
   );
   assert.match(item.title, /Dong Won Jeon's Paper/);
-  assert.match(item.title, /Published in Advanced Materials \(IF: 29\.1\)/);
+  assert.match(item.title, /Published in Advanced Materials \(IF: 29\.1, Q1 - 2\.0%\)/);
   assert.doesNotMatch(item.title, /Published Online/);
   assert.match(item.title, /Selected for the Back Cover/);
   assert.match(item.text, /IF: 29\.1/);
   assert.doesNotMatch(item.text, /contributed equally|co-first authors/i);
-  assert.match(item.text, /10\.1002\/adma\.74502/);
+  assert.equal(item.paperUrl, "https://doi.org/10.1002/adma.74502");
   assert.equal(
     item.sourceUrl,
     "https://www.skku.edu/skku/research/industry/researchStory_view.do?mode=view&articleNo=139377"
